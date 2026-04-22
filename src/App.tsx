@@ -191,7 +191,7 @@ const Navbar = ({ onReset, onSymptomCheck, language, setLanguage, isAnalyzing }:
 };
 
 const LandingPage = ({ onStart }: { onStart: () => void }) => (
-  <div className="min-h-screen pt-32 pb-20 px-4">
+  <div className="min-h-screen pt-24 sm:pt-32 pb-20 px-4 overflow-x-hidden">
     <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
       <motion.div
         initial={{ opacity: 0, x: -20 }}
@@ -202,10 +202,10 @@ const LandingPage = ({ onStart }: { onStart: () => void }) => (
           <Zap className="w-3 h-3" />
           AI-Powered Health Assistant
         </div>
-        <h1 className="text-5xl lg:text-7xl font-bold text-slate-900 dark:text-white leading-[1.1] mb-6">
+        <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-slate-900 dark:text-white leading-[1.1] mb-6">
           Understand your <span className="text-emerald-600">prescriptions</span> in seconds.
         </h1>
-        <p className="text-xl text-slate-600 dark:text-slate-400 mb-10 leading-relaxed max-w-xl">
+        <p className="text-lg sm:text-xl text-slate-600 dark:text-slate-400 mb-10 leading-relaxed max-w-xl">
           PharmaLens uses advanced AI to analyze your medical prescriptions, explaining medications, dosages, and safety precautions in plain language.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
@@ -222,7 +222,7 @@ const LandingPage = ({ onStart }: { onStart: () => void }) => (
           </div>
         </div>
         
-        <div className="mt-16 grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-8 border-t border-slate-100 dark:border-slate-800 pt-12">
+        <div className="mt-12 sm:mt-16 grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8 border-t border-slate-100 dark:border-slate-800 pt-12">
           <div>
             <div className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">99%</div>
             <div className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">OCR Accuracy</div>
@@ -244,10 +244,10 @@ const LandingPage = ({ onStart }: { onStart: () => void }) => (
         transition={{ duration: 0.8, delay: 0.2 }}
         className="relative"
       >
-        <div className="absolute -top-10 -left-10 w-64 h-64 bg-emerald-200/30 dark:bg-emerald-900/10 rounded-full blur-3xl" />
-        <div className="absolute -bottom-10 -right-10 w-64 h-64 bg-blue-200/30 dark:bg-blue-900/10 rounded-full blur-3xl" />
+        <div className="absolute -top-10 -left-10 w-48 sm:w-64 h-48 sm:h-64 bg-emerald-200/30 dark:bg-emerald-900/10 rounded-full blur-3xl" />
+        <div className="absolute -bottom-10 -right-10 w-48 sm:w-64 h-48 sm:h-64 bg-blue-200/30 dark:bg-blue-900/10 rounded-full blur-3xl" />
         
-        <div className="relative bg-white dark:bg-slate-900 rounded-[2.5rem] p-8 shadow-2xl border border-slate-100 dark:border-slate-800 overflow-hidden">
+        <div className="relative bg-white dark:bg-slate-900 rounded-[2rem] sm:rounded-[2.5rem] p-6 sm:p-8 shadow-2xl border border-slate-100 dark:border-slate-800 overflow-hidden">
           <div className="flex items-center justify-between mb-8">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center">
